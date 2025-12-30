@@ -1,0 +1,9 @@
+
+> time@0.1.0 build
+> tauri build
+
+       Error `tauri.conf.json` error on `build`: Additional properties are not allowed ('devPath', 'windows' were unexpected)
+       Error `tauri.conf.json` error on `bundle > macOS`: Additional properties are not allowed ('useBootstrapper', 'license' were unexpected)
+       Error `tauri.conf.json` error on `bundle > windows`: Additional properties are not allowed ('signingIdentity', 'artifactName', 'installerArtifactName' were unexpected)
+       Error `tauri.conf.json` error on `bundle`: Additional properties are not allowed ('identifier', 'deb' were unexpected)
+       Error `tauri.conf.json` error: Additional properties are not allowed ('updater' was unexpected)

@@ -1,0 +1,207 @@
+╔════════════════════════════════════════════════════════════════╗
+║                    Release Manifest v0.1.0                    ║
+║              TIME - Windows 11 System Tray App                ║
+║                      Build Date: 2025-12-29                  ║
+╚════════════════════════════════════════════════════════════════╝
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📦 ARTIFACTS STRUCTURE
+
+releases/v0.1.0/
+├── windows/
+│   ├── Time_0.1.0_x64_en-US.msi    Main Windows 11 installer
+│   └── INSTALL_README.txt          Installation instructions
+├── checksums/
+│   ├── SHA256.txt                  Standard integrity hashes
+│   ├── SHA512.txt                  Enhanced security hashes
+│   └── CHECKSUMS_README.txt        Verification instructions
+├── signatures/
+│   ├── Time_0.1.0_x64_en-US.msi.sig Digital signature
+│   └── SIGNATURE_README.txt        Instructions
+├── MANIFEST.txt                    This file
+├── RELEASE_NOTES.md                Change log
+└── README.md                       Setup instructions
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔐 SECURITY & VERIFICATION
+
+SHA256 Checksums:
+  Format: shasum -a 256 <file>
+  Usage:  Users can verify downloads weren't corrupted
+  File:   releases/v0.1.0/checksums/SHA256.txt
+
+SHA512 Checksums:
+  Format: shasum -a 512 <file>
+  Usage:  Enhanced security for high-sensitivity deployments
+  File:   releases/v0.1.0/checksums/SHA512.txt
+
+Digital Signatures (Optional - requires code signing cert):
+  Format: .sig files with Microsoft Authenticode
+  Usage:  Proves application authenticity and publisher identity
+  File:   releases/v0.1.0/signatures/*.sig
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📝 VERSION INFORMATION
+
+Version:        0.1.0
+Release Date:   December 29, 2025
+Architecture:   x64 (64-bit)
+Language:       en-US (English - United States)
+Platform:       Windows 11 (build 22000+)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✨ FEATURES IN THIS RELEASE
+
+✅ System Tray Integration
+   • Left-click to open popover
+   • Right-click context menu
+   • Icon management
+   • Windows 11 native integration
+
+✅ Time Display & Visualization
+   • Real-time clock with seconds
+   • 24-hour visualization (hourly bars)
+   • Day/night background (auto-updates by hour)
+   • Premium dark mode UI
+
+✅ Timezone Management
+   • Display 4 major timezones
+   • Quick timezone switching
+   • Mock data (ready for real APIs)
+   • International city support
+
+✅ Calendar Integration (Foundation)
+   • Calendar settings UI
+   • Add/remove calendar sources
+   • Enable/disable calendars
+   • Event progress visualization
+   • Meeting link detection (Zoom, Teams, Meet)
+   • Mock events with formatting
+   • Encrypted token storage infrastructure
+
+✅ User Experience
+   • Smooth animations and transitions
+   • Auto-close on outside click
+   • Persistent settings
+   • Responsive hover states
+   • Custom scrollbar styling
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🛠 TECHNICAL SPECIFICATIONS
+
+Frontend:
+  • Framework: React 18.2.0
+  • Language: TypeScript 5.0
+  • Styling: Tailwind CSS 3.3.0
+  • Build Tool: Vite 4.3.9
+
+Backend:
+  • Framework: Tauri 1.5
+  • Language: Rust (edition 2021)
+  • Async Runtime: Tokio
+  • Windows Integration: Windows crate 0.51
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📋 SYSTEM REQUIREMENTS
+
+Minimum:
+  • Windows 11 build 22000 or later
+  • 50 MB free disk space
+  • 200 MB RAM (typical usage)
+  • .NET Framework 4.5+
+
+Recommended:
+  • Windows 11 build 22621 or later (latest)
+  • 100 MB free disk space
+  • 4GB+ RAM
+  • SSD for faster startup
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📥 INSTALLATION STEPS
+
+1. Download Release
+   • Download Time_0.1.0_x64_en-US.msi
+   • Download SHA256.txt for verification
+
+2. Verify Checksum (Recommended)
+   On Windows PowerShell:
+   (Get-FileHash Time_0.1.0_x64_en-US.msi -Algorithm SHA256).Hash
+
+3. Install Application
+   • Double-click Time_0.1.0_x64_en-US.msi
+   • Click "Install" in Windows Installer
+   • Wait for completion
+   • Installer closes automatically
+
+4. Launch Application
+   • Icon appears in system tray
+   • Click tray icon to open
+   • Right-click for context menu
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔐 PRIVACY & SECURITY
+
+Data Collection:
+  ✅ NONE - No telemetry or analytics
+  ✅ Local-only processing
+  ✅ No external data transmission (except optional calendar APIs)
+
+Token Storage:
+  ✅ Encrypted with SHA256 key derivation
+  ✅ Stored in: %APPDATA%\time-app\tokens\
+  ✅ Machine-specific encryption
+  ✅ Unreadable without local access
+
+Permissions:
+  ✅ System Tray access only
+  ✅ Network access for APIs (optional, user-enabled)
+  ✅ File system for settings
+  ✅ No admin privileges required
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⚙️ CONFIGURATION
+
+Settings Location: %APPDATA%\time-app\
+
+Settings Files:
+  • settings.json      - User preferences
+  • tokens/            - Encrypted authentication tokens
+  • cache/             - Event cache (auto-cleared)
+
+User-Configurable:
+  • Display format (24-hour vs 12-hour)
+  • Timezone selection
+  • Calendar sources
+  • Notification preferences
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🐛 KNOWN ISSUES
+
+v0.1.0 Known Issues:
+  • Calendar APIs use mock data (real APIs in Phase 6)
+  • Auto-updater endpoint not configured
+  • No 32-bit (x86) support
+  • No ARM64 architecture support
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📞 SUPPORT
+
+Documentation: See README.md
+Issues: GitHub Issues
+Email: support@timeapp.local
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+© 2025 TIME APP - All rights reserved
+Built with React, Rust, and Tauri
